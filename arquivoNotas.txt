@@ -1,0 +1,5 @@
+BEM   255   220   90   2   1   34   7   "Bem-vindo ao mural de notas! Use as setas para andar e n para criar uma nota."
+TRB   120   200   255   40   1   30   8   "Entregar o trabalho de Laboratorio de Programacao"
+MER   140   230   140   74   1   26   9   "arroz feijao cafe leite pao"
+TRB   255   150   150   2   10   34   6   "Revisar alocacao dinamica e ponteiros"
+IDE   210   170   255   40   11   30   7   "Ideia: busca por texto e por etiqueta"
